@@ -1,0 +1,15 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0e1525;
+  color: #f1f5f9;
+  padding: 28px;
+}
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #05111a;
+  font-weight: 700;
+  cursor: pointer;
+}
